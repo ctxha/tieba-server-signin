@@ -1,0 +1,24 @@
+[Unit]
+Description=Baidu Tieba daily sign-in
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=2h
+StartLimitBurst=2
+
+[Service]
+Type=oneshot
+User=tieba-signin
+Group=tieba-signin
+ExecStart=/usr/bin/python3 /opt/tieba-signin/signin.py
+Restart=on-failure
+RestartSec=30min
+RestartPreventExitStatus=77 78
+TimeoutStartSec=15min
+MemoryMax=512M
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/tieba-signin
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK

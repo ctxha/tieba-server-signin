@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Tieba sign-in every morning at 09:00 China time
+
+[Timer]
+OnCalendar=*-*-* 09:00:00 Asia/Shanghai
+Persistent=yes
+Unit=tieba-signin.service
+
+[Install]
+WantedBy=timers.target

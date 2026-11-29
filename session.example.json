@@ -1,0 +1,23 @@
+[
+  {
+    "name": "BDUSS",
+    "domain": ".baidu.com",
+    "path": "/",
+    "value": "",
+    "expires": -1
+  },
+  {
+    "name": "BDUSS_BFESS",
+    "domain": ".baidu.com",
+    "path": "/",
+    "value": "",
+    "expires": -1
+  },
+  {
+    "name": "STOKEN",
+    "domain": ".tieba.baidu.com",
+    "path": "/",
+    "value": "",
+    "expires": -1
+  }
+]

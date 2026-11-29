@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+session.json
+session.*.json
+!session.example.json
+last-run*.json
+run.lock
+browser-*/
+*.pem
+*.key
